@@ -1,652 +1,727 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Arsema Desalegn, Software Engineering
-student and aspiring web developer in Addis Ababa.">
-    <meta name="keywords" content="Arsema Desalegn", portfolio, software engineering, web
-developer, HTML">
-    <meta name="author" content="Arsema Desalegn">
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Arsema Desalegn, Software Engineering student and aspiring web developer in Addis Ababa.">
+    <meta name="keywords" content="Arsema Desalegn, portfolio, software engineering, web developer, HTML">
+    <meta name="author" content="Arsema Desalegn">
+
     <title>Arsema Desalegn | Portfolio</title>
-    <link rel="icon" type="image/png" href="images/favicon.jpg">
-    <link rel="stylesheet" href="css/styel.css">
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-    rel="stylesheet">
+
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <header>
-
         <canvas id="myLogo" width="120" height="120">
-    Arsema Desalegn logo
-</canvas>
-    <h1 >
-        Arsema Desalegn</h1
-    <p>Software Engineering student and aspiring software developer.</p>
-    <button type="button"
-        onclick="document.getElementById('hire-dialog').showModal()">
-    Hire Me
-</button>
+            Arsema Desalegn logo
+        </canvas>
 
-<dialog id="hire-dialog">
+        <h1>Arsema Desalegn</h1>
 
-    <h2>Available for internships</h2>
-    <p>
-        I am available for internships and freelance web projects
-        from June 2027.</p>
-    <p>
-        Send me a message or download my CV.</p>
-    <button type="button"
-            onclick="document.getElementById('hire-dialog').close()">Close
-    </button>
+        <p class="tagline">Software Engineering student and aspiring software developer.</p>
 
-</dialog>
-    <img src="images/profile.jpg"
-     alt="Portrait of Arsema Desalegn"
-     title="Arsema Desalegn"
-     width="200"
-     height="200">
-    
-<nav>
-    <a href="#about">About</a> |
-    <a href="#skills">Skills</a> |
-    <a href="#projects">Projects</a> |
-    <a href="#education">Education</a> |
-    <a href="#contact">Contact</a> |
-    <a href="projects.html">All Projects</a>
-</nav>
+        <button type="button" class="btn" onclick="document.getElementById('hire-dialog').showModal()">
+            Hire Me
+        </button>
+
+        <dialog id="hire-dialog">
+            <h2>Available for internships</h2>
+
+            <p>
+                I am available for internships and freelance web projects
+                from June 2027.
+            </p>
+
+            <p>Send me a message or download my CV.</p>
+
+            <button type="button" class="btn btn-secondary" onclick="document.getElementById('hire-dialog').close()">
+                Close
+            </button>
+        </dialog>
+
+        <img src="images/profile.jpg"
+             alt="Portrait of Arsema Desalegn"
+             title="Arsema Desalegn"
+             width="200"
+             height="200">
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+            <a href="projects.html">All Projects</a>
+        </nav>
     </header>
+
     <main>
-        
-    <hr>
+        <section id="about">
+            <h2>About Me</h2>
 
-    <section id="about">
-        <h2>About Me</h2>
+            <p>
+                I am a 3<sup>rd</sup>-year
+                <strong>Software Engineering</strong> student at
+                <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>.
+                I <em>really</em> enjoy learning programming and building websites,
+                and my current goal is to
+                <mark>become a skilled software developer</mark>.
+            </p>
 
-        I am a 3<sup>rd</sup>-year
-        <strong>Software Engineering</strong> student at
-        <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>
-        I <em>really</em> enjoy learning programming and building websites,
-        and my current goal is to
-        <mark>become a skilled software developer</mark>.
-   
-    <p>
-    My favourite tag is &lt;main&gt;, because it tells the browser
-    where the important content is &amp; helps screen readers.
-    </p>
-    <p>
-        Languages I have studied: <b>C++</b>,
-        <b>Java(currently)</b>, and <i>currently learning</i>
-        JavaScript and HTML.
-    </p>
-    <p>
-    I am learning
-    <abbr title="HyperText Markup Language">HTML</abbr>
-    and developing my web development skills.
-    </p>
+            <p>
+                My favourite tag is &lt;main&gt;, because it tells the browser
+                where the important content is &amp; helps screen readers.
+            </p>
 
+            <p>
+                Languages I have studied: <b>C++</b>,
+                <b>Java (currently)</b>, and <i>currently learning</i>
+                JavaScript and HTML.
+            </p>
 
-    <p>
-        Fun fact: I enjoy solving programming problems
-        and learning new technologies.
-    </p>
-    <h3>Hear my introduction</h3>
+            <p>
+                I am learning
+                <abbr title="HyperText Markup Language">HTML</abbr>
+                and developing my web development skills.
+            </p>
 
-    <audio controls>
-    <source src="media/Intro.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-    </audio>
-    </section>
+            <p>
+                Fun fact: I enjoy solving programming problems
+                and learning new technologies.
+            </p>
 
-    <aside>
-    <hr>
-    
-    <h2>What Inspires Me</h2>
+            <h3>Hear my introduction</h3>
 
-    <blockquote>
-        "Every blessing ignored becomes a curse." — The Alchemist
-    </blockquote>
+            <audio controls>
+                <source src="media/Intro.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
 
-    <p>
-        My teacher always says <q>practice beats theory</q>,
-        so I code every day.
-    </p>
+        <aside>
+            <h2>What Inspires Me</h2>
 
-    <p>
-        Book I would like to read:
-        <cite>Clean Code</cite> by Robert C. Martin.
-    </p>
-    <h3>A Talk I Recommend</h3>
+            <blockquote>
+                "Every blessing ignored becomes a curse." — The Alchemist
+            </blockquote>
 
-    <iframe src="https://www.youtube.com/embed/it1rTvBcfRg?si=c5G9mUIVOmILNPWR" 
-    width="560"
-    height="315"
-    title="YouTube video: My recommended programming talk"
-    allowfullscreen>
-    </iframe>
-    <hr>
-    </aside>
-    
-<section id="skills">
-    <h2>Skills</h2>
-<ul>
-    <li>Programming Languages
-        <ul type="square">
-            <li>C++ (intermediate knowledge)</li>
-            <li>Java</li>
-        </ul>
-    </li>
-    <li>Web Development
-        <ul type="circle">
-            <li>HTML</li>
-            <li>CSS (learning)</li>
-            <li>JavaScript (learning)</li>
-        </ul>
-    </li>
-    <li>Soft Skills
-        <ul>
-            <li>Communication</li>
-            <li>Problem-solving</li>
-            <li>Teamwork</li>
-        </ul>
-    </li>
-</ul>
+            <p>
+                My teacher always says <q>practice beats theory</q>,
+                so I code every day.
+            </p>
 
+            <p>
+                Book I would like to read:
+                <cite>Clean Code</cite> by Robert C. Martin.
+            </p>
 
-<h3>My Learning Roadmap</h3>
-<ol type="1">
-    <li>Improve my HTML skills</li>
-    <li>Learn CSS layout and design</li>
-    <li>Learn JavaScript and the DOM</li>
-    <li>Learn database development and integration</li>
-    <li>Deploy my portfolio online</li>
-</ol>
+            <h3>A Talk I Recommend</h3>
 
-<h3>Tools I Use</h3>
-<dl>
-    <dt>VS Code</dt>
-    <dd>The code editor I use to write and edit my HTML files.</dd>
+            <iframe
+                src="https://www.youtube.com/embed/it1rTvBcfRg?si=c5G9mUIVOmILNPWR"
+                width="560"
+                height="315"
+                title="YouTube video: My recommended programming talk"
+                allowfullscreen>
+            </iframe>
+        </aside>
 
-    <dt>Chrome DevTools</dt>
-    <dd>Helps me inspect web pages and find HTML errors.</dd>
+        <section id="skills">
+            <h2>Skills</h2>
 
-    <dt>Git and GitHub</dt>
-    <dd>Help me track code changes and store my projects online.</dd>
-</dl>
-    <h3>Skill Levels</h3>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>C++ (intermediate knowledge)</li>
+                        <li>Java</li>
+                    </ul>
+                </li>
 
-<p>HTML</p>
-<meter min="0" max="100"
-       low="40" high="75" optimum="90"
-       value="80">80%</meter>
+                <li>Web Development
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS (learning)</li>
+                        <li>JavaScript (learning)</li>
+                    </ul>
+                </li>
 
-<p>Python</p>
-<meter min="0" max="100"
-       low="40" high="75" optimum="90"
-       value="50">50%</meter>
+                <li>Soft Skills
+                    <ul>
+                        <li>Communication</li>
+                        <li>Problem-solving</li>
+                        <li>Teamwork</li>
+                    </ul>
+                </li>
+            </ul>
 
-<p>JavaScript</p>
-<meter min="0" max="100"
-       low="40" high="75" optimum="90"
-       value="20">20%</meter>
+            <h3>My Learning Roadmap</h3>
 
-<p>C++</p>
-<meter min="0" max="100"
-       low="40" high="75" optimum="90"
-       value="65">65%</meter>
-    <h3>My Skill Chart</h3>
+            <ol>
+                <li>Improve my HTML skills</li>
+                <li>Learn CSS layout and design</li>
+                <li>Learn JavaScript and the DOM</li>
+                <li>Learn database development and integration</li>
+                <li>Deploy my portfolio online</li>
+            </ol>
 
-<canvas id="skillChart" width="300" height="150">
-    A bar chart showing my programming skill levels.
-</canvas>
-</section>
+            <h3>Tools I Use</h3>
 
-    <section id="projects">
-        <h2>Projects</h2>
-    <article>
-    <h3>C++ Programming Assignments</h3>
-    <img src="images/project-cpp.jpg"
-         alt="Screenshot of my C++ programming assignments"
-         width="400">
-    <p>Programming exercises completed while learning C++ and problem-solving techniques.</p>
-     </article>
+            <dl>
+                <dt>VS Code</dt>
+                <dd>The code editor I use to write and edit my HTML files.</dd>
 
-    <article>
-    <h3>HTML Portfolio Lab</h3>
-    <img src="images/project-portfolio.png"
-     alt="Screenshot of my personal portfolio website"
-     width="400"
-     height="250">
-    <p>A practical project for learning HTML document structure, headings, paragraphs, and links.</p>
-    </article>
+                <dt>Chrome DevTools</dt>
+                <dd>Helps me inspect web pages and find HTML errors.</dd>
 
-    <article>
-    <h3>Database Management Project</h3>
-    <img src="images/project-DBS.jpg"
-         alt="Screenshot of my Database Management project"
-         width="400">
-    <p>Learning about database design, data organization, and managing information.</p>
-    </article>
-    <article>
-    <h3>My First Program</h3>
+                <dt>Git and GitHub</dt>
+                <dd>Help me track code changes and store my projects online.</dd>
+            </dl>
 
-    <p>
-        Here is a simple Python program that prints a message:
-    </p>
+            <h3>Skill Levels</h3>
 
-    <pre><code>print("Hello, World!")</code></pre>
+            <p>HTML</p>
+            <meter min="0" max="100" low="40" high="75" optimum="90" value="80">80%</meter>
 
-    <p>Here is an example in C++:</p>
+            <p>Python</p>
+            <meter min="0" max="100" low="40" high="75" optimum="90" value="50">50%</meter>
 
-    <pre><code>#include &lt;iostream&gt;
+            <p>JavaScript</p>
+            <meter min="0" max="100" low="40" high="75" optimum="90" value="20">20%</meter>
+
+            <p>C++</p>
+            <meter min="0" max="100" low="40" high="75" optimum="90" value="65">65%</meter>
+
+            <h3>My Skill Chart</h3>
+
+            <canvas id="skillChart" width="300" height="150">
+                A bar chart showing my programming skill levels.
+            </canvas>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article class="card">
+                <h3>C++ Programming Assignments</h3>
+
+                <img src="images/project-cpp.jpg"
+                     alt="Screenshot of my C++ programming assignments"
+                     width="400">
+
+                <p>
+                    Programming exercises completed while learning C++
+                    and problem-solving techniques.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>HTML Portfolio Lab</h3>
+
+                <img src="images/project-portfolio.png"
+                     alt="Screenshot of my personal portfolio website"
+                     width="400"
+                     height="250">
+
+                <p>
+                    A practical project for learning HTML document structure,
+                    headings, paragraphs, and links.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Database Management Project</h3>
+
+                <img src="images/project-DBS.jpg"
+                     alt="Screenshot of my Database Management project"
+                     width="400">
+
+                <p>
+                    Learning about database design, data organization,
+                    and managing information.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>My First Program</h3>
+
+                <p>
+                    Here is a simple Python program that prints a message:
+                </p>
+
+                <pre><code>print("Hello, World!")</code></pre>
+
+                <p>Here is an example in C++:</p>
+
+                <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
 int main() {
     cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
     return 0;
 }</code></pre>
-    <p><a href="projects.html">See all my projects →</a></p>
-    <hr>
-    </article>
-    </section>
-    
-   <section id="education">
-    <h2>Education</h2>
 
-    <h3>BSc in Software Engineering</h3>
-    <p>Addis Ababa Science and Technology University,<time datetime="2023-09">september 2023</time>-present </p>
-    <h3>Degree Progress</h3>
+                <p><a href="projects.html">See all my projects →</a></p>
+            </article>
+        </section>
 
-    <progress value="40" max="100">40%</progress>
+        <section id="education">
+            <h2>Education</h2>
 
-    <p>40% complete</p>
-```html
-<table border="1" cellpadding="8" cellspacing="0">
-    <caption>Academic Record — BSc in Software Engineering</caption>
+            <h3>BSc in Software Engineering</h3>
 
-    <thead>
-        <tr>
-            <th>Year</th>
-            <th>Semester</th>
-            <th>Course</th>
-            <th>Credit Hours</th>
-            <th>Grade</th>
-        </tr>
-    </thead>
+            <p>
+                Addis Ababa Science and Technology University,
+                <time datetime="2023-09">September 2023</time>-present
+            </p>
 
-    <tbody>
-        <!-- YEAR 1: 14 courses -->
+            <h3>Degree Progress</h3>
 
-        <!-- Year 1, Semester 1: 8 courses -->
-        <tr>
-            <th rowspan="14">Year 1</th>
-            <td rowspan="8">Semester I</td>
-            <td>Logic and Critical Thinking (Phil1009)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>General Psychology (Psyc1011)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Communicative English Language Skills I (FLEn1003)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Geography of Ethiopia and the Horn (GeEs1005)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Mathematics for Natural Science (Math1007)</td>
-            <td>3</td>
-            <td>B</td>
-        </tr>
-        <tr>
-            <td>Social Anthropology (Anth1002)</td>
-            <td>2</td>
-            <td>A+</td>
-        </tr>
-        <tr>
-            <td>Entrepreneurship for Engineers (Entr1106)</td>
-            <td>3</td>
-            <td>A+</td>
-        </tr>
-        <tr>
-            <td>Physical Fitness (SpSc1013)</td>
-            <td>0</td>
-            <td>P</td>
-        </tr>
+            <progress value="40" max="100">40%</progress>
 
-        <!-- Year 1, Semester 2: 6 courses -->
-        <tr>
-            <td rowspan="6">Semester II</td>
-            <td>General Physics (Phys1001)</td>
-            <td>3</td>
-            <td>B+</td>
-        </tr>
-        <tr>
-            <td>Communicative English Language Skills II (FLEn1004)</td>
-            <td>3</td>
-            <td>B+</td>
-        </tr>
-        <tr>
-            <td>Moral and Civic Education (MCIE1012)</td>
-            <td>2</td>
-            <td>A-</td>
-        </tr>
-        <tr>
-            <td>Inclusiveness (Incl1010)</td>
-            <td>2</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Emerging Technology for Engineers (EmTe1108)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Applied Mathematics IB (Math1014)</td>
-            <td>4</td>
-            <td>C</td>
-        </tr>
+            <p>40% complete</p>
 
-        <!-- YEAR 2: 11 courses -->
+            <table>
+                <caption>Academic Record — BSc in Software Engineering</caption>
 
-        <!-- Year 2, Semester 1: 5 courses -->
-        <tr>
-            <th rowspan="11">Year 2</th>
-            <td rowspan="5">Semester I</td>
-            <td>Introduction to Software Engineering and Computing (SWEG2101)</td>
-            <td>4</td>
-            <td>B</td>
-        </tr>
-        <tr>
-            <td>Fundamentals of Programming I (SWEG2103)</td>
-            <td>3</td>
-            <td>C</td>
-        </tr>
-        <tr>
-            <td>Discrete Mathematics for Software Engineering (SWEG2105)</td>
-            <td>3</td>
-            <td>B</td>
-        </tr>
-        <tr>
-            <td>History of Ethiopia and the Horn (Hist2002)</td>
-            <td>3</td>
-            <td>A</td>
-        </tr>
-        <tr>
-            <td>Global Trend (GLT-2011)</td>
-            <td>2</td>
-            <td>A</td>
-        </tr>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Course</th>
+                        <th>Credit Hours</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
 
-        <!-- Year 2, Semester 2: 6 courses -->
-        <tr>
-            <td rowspan="6">Semester II</td>
-            <td>Probability and Statistics (Stat2091)</td>
-            <td>3</td>
-            <td>B-</td>
-        </tr>
-        <tr>
-            <td>Economics (Econ2009)</td>
-            <td>3</td>
-            <td>A+</td>
-        </tr>
-        <tr>
-            <td>Fundamentals of Programming II (SWEG2102)</td>
-            <td>3</td>
-            <td>B+</td>
-        </tr>
-        <tr><td>Digital Logic Design (EEng2004)</td>
-            <td>3</td>
-            <td>B+</td>
-        </tr>
-        <tr>
-            <td>Data Communication and Computer Networks (SWEG2106)</td>
-            <td>4</td>
-            <td>B-</td>
-        </tr>
-        <tr>
-            <td>Database Systems (SWEG2108)</td>
-            <td>4</td>
-            <td>B+</td>
-        </tr>
-    </tbody>
+                <tbody>
+                    <tr>
+                        <th rowspan="14">Year 1</th>
+                        <td rowspan="8">Semester I</td>
+                        <td>Logic and Critical Thinking (Phil1009)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-    <tfoot>
-        <tr>
-            <th colspan="3">Total Credit Hours</th>
-            <th>72</th>
-            <th></th>
-        </tr>
-    </tfoot>
-</table>
-<hr>
- </section>
+                    <tr>
+                        <td>General Psychology (Psyc1011)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-<section id="contact">
-    <h2>Contact Me</h2>
+                    <tr>
+                        <td>Communicative English Language Skills I (FLEn1003)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-<p>Address:<br>
-Addis Ababa,<br>
-Ethiopia</p>
+                    <tr>
+                        <td>Geography of Ethiopia and the Horn (GeEs1005)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-<p>Email: <a href="mailto:arsema.desalegn@aastustudent.edu.et">arsema.desalegn@aastustudent.edu.et</a></p>
+                    <tr>
+                        <td>Mathematics for Natural Science (Math1007)</td>
+                        <td>3</td>
+                        <td>B</td>
+                    </tr>
 
-<p>Phone: +251&nbsp;911&nbsp;223&nbsp;344</p>
+                    <tr>
+                        <td>Social Anthropology (Anth1002)</td>
+                        <td>2</td>
+                        <td>A+</td>
+                    </tr>
 
-<p>GitHub: <a href="https://github.com/arsema-desalegn">My GitHub Profile</a></p>
+                    <tr>
+                        <td>Entrepreneurship for Engineers (Entr1106)</td>
+                        <td>3</td>
+                        <td>A+</td>
+                    </tr>
 
-<p>LinkedIn: <a href="https://www.linkedin.com/in/arsema-desalegn-740219343">My LinkedIn Profile</a></p>
+                    <tr>
+                        <td>Physical Fitness (SpSc1013)</td>
+                        <td>0</td>
+                        <td>P</td>
+                    </tr>
 
-<p><a href="files/my_cv.pdf" download><abbr title="Curriculum Vitae">Download my CV (PDF)</abbr>
-</a></p>
+                    <tr>
+                        <td rowspan="6">Semester II</td>
+                        <td>General Physics (Phys1001)</td>
+                        <td>3</td>
+                        <td>B+</td>
+                    </tr>
 
+                    <tr>
+                        <td>Communicative English Language Skills II (FLEn1004)</td>
+                        <td>3</td>
+                        <td>B+</td>
+                    </tr>
 
-<h3>Connect with me</h3>
+                    <tr>
+                        <td>Moral and Civic Education (MCIE1012)</td>
+                        <td>2</td>
+                        <td>A-</td>
+                    </tr>
 
-<img src="images/connect-banner.jpg"
-     usemap="#connectmap"
-     alt="Connect with me through GitHub, LinkedIn, or email"
-     width="600"
-     height="200">
+                    <tr>
+                        <td>Inclusiveness (Incl1010)</td>
+                        <td>2</td>
+                        <td>A</td>
+                    </tr>
 
-<map name="connectmap">
-    <area shape="rect"
-          coords="20,40,180,160"
-          href="https://github.com/arsema-desalegn"
-          alt="GitHub">
+                    <tr>
+                        <td>Emerging Technology for Engineers (EmTe1108)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-    <area shape="circle"
-          coords="300,100,70"
-          href="https://www.linkedin.com/in/arsema-desalegn-740219343"
-          alt="LinkedIn">
+                    <tr>
+                        <td>Applied Mathematics IB (Math1014)</td>
+                        <td>4</td>
+                        <td>C</td>
+                    </tr>
 
-    <area shape="rect"
-          coords="420,40,580,160"
-          href="mailto:arsema.desalegn@aastustudent.edu.et"
-          alt="Email">
-</map>
-<h3>Where I Study</h3>
+                    <tr>
+                        <th rowspan="11">Year 2</th>
+                        <td rowspan="5">Semester I</td>
+                        <td>Introduction to Software Engineering and Computing (SWEG2101)</td>
+                        <td>4</td>
+                        <td>B</td>
+                    </tr>
 
-<iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940058128082!2d38.80975339999999!3d8.8851654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793798525277!5m2!1sen!2set" >
-    width="600"
-    height="450"
-    title="The Map of Addis Ababa Science and Technology University"
-    allowfullscreen>
-</iframe>
+                    <tr>
+                        <td>Fundamentals of Programming I (SWEG2103)</td>
+                        <td>3</td>
+                        <td>C</td>
+                    </tr>
 
-    <form action="thank-you.html" method="GET">
-    <h3>Send me a message</h3>
+                    <tr>
+                        <td>Discrete Mathematics for Software Engineering (SWEG2105)</td>
+                        <td>3</td>
+                        <td>B</td>
+                    </tr>
 
-    <fieldset>
+                    <tr>
+                        <td>History of Ethiopia and the Horn (Hist2002)</td>
+                        <td>3</td>
+                        <td>A</td>
+                    </tr>
 
-        <legend>Your Details</legend>
+                    <tr>
+                        <td>Global Trend (GLT-2011)</td>
+                        <td>2</td>
+                        <td>A</td>
+                    </tr>
 
-        <label for="fullname">Full name:</label>
-        <input type="text" id="fullname" name="fullname" required>
+                    <tr>
+                        <td rowspan="6">Semester II</td>
+                        <td>Probability and Statistics (Stat2091)</td>
+                        <td>3</td>
+                        <td>B-</td>
+                    </tr>
 
-        <br><br>
+                    <tr>
+                        <td>Economics (Econ2009)</td>
+                        <td>3</td>
+                        <td>A+</td>
+                    </tr>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email"required >
+                    <tr>
+                        <td>Fundamentals of Programming II (SWEG2102)</td>
+                        <td>3</td>
+                        <td>B+</td>
+                    </tr>
 
-    </fieldset>
-    <fieldset>
+                    <tr>
+                        <td>Digital Logic Design (EEng2004)</td>
+                        <td>3</td>
+                        <td>B+</td>
+                    </tr>
 
-    <legend>Project Details</legend>
+                    <tr>
+                        <td>Data Communication and Computer Networks (SWEG2106)</td>
+                        <td>4</td>
+                        <td>B-</td>
+                    </tr>
 
-    <label for="phone">Phone (optional):</label>
+                    <tr>
+                        <td>Database Systems (SWEG2108)</td>
+                        <td>4</td>
+                        <td>B+</td>
+                    </tr>
+                </tbody>
 
-    <input type="text" id="phone" name="phone"
-           pattern="0[79][0-9]{8}"
-           title="10 digits starting with 09 or 07">
+                <tfoot>
+                    <tr>
+                        <th colspan="3">Total Credit Hours</th>
+                        <th>72</th>
+                        <th></th>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
 
-    <br><br>
+        <section id="contact">
+            <h2>Contact Me</h2>
 
-    <p>Preferred contact method:</p>
+            <p>
+                Address:<br>
+                Addis Ababa,<br>
+                Ethiopia
+            </p>
 
-    <input type="radio" id="by-email"
-           name="contact-method" value="email" checked>
+            <p>
+                Email:
+                <a href="mailto:arsema.desalegn@aastustudent.edu.et">arsema.desalegn@aastustudent.edu.et</a>
+            </p>
 
-    <label for="by-email">Email</label>
+            <p>Phone: +251&nbsp;911&nbsp;223&nbsp;344</p>
 
-    <input type="radio" id="by-phone"
-           name="contact-method" value="phone">
+            <p>
+                GitHub:
+                <a href="https://github.com/arsema-desalegn">My GitHub Profile</a>
+            </p>
 
-    <label for="by-phone">Phone</label>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/arsema-desalegn-740219343">My LinkedIn Profile</a>
+            </p>
 
-    <br><br>
+            <p>
+                <a href="files/my_cv.pdf" download>
+                    <abbr title="Curriculum Vitae">Download my CV (PDF)</abbr>
+                </a>
+            </p>
 
-    <label for="meeting">Preferred meeting date:</label>
+            <h3>Connect with me</h3>
 
-    <input type="date" id="meeting" name="meeting"
-           min="2026-11-01">
+            <img src="images/connect-banner.jpg"
+                 usemap="#connectmap"
+                 alt="Connect with me through GitHub, LinkedIn, or email"
+                 width="600"
+                 height="200">
 
-    <br><br>
+            <map name="connectmap">
+                <area shape="rect"
+                      coords="20,40,180,160"
+                      href="https://github.com/arsema-desalegn"
+                      alt="GitHub">
 
-    <label for="weeks">Project length (weeks):</label>
+                <area shape="circle"
+                      coords="300,100,70"
+                      href="https://www.linkedin.com/in/arsema-desalegn-740219343"
+                      alt="LinkedIn">
 
-    <input type="number" id="weeks" name="weeks"
-           min="1" max="52" step="1">
+                <area shape="rect"
+                      coords="420,40,580,160"
+                      href="mailto:arsema.desalegn@aastustudent.edu.et"
+                      alt="Email">
+            </map>
 
-    <br><br>
+            <h3>Where I Study</h3>
 
-    <label for="brief">Attach a project brief:</label>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940058128082!2d38.80975339999999!3d8.8851654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793798525277!5m2!1sen!2set"
+                width="600"
+                height="450"
+                title="Map of Addis Ababa Science and Technology University"
+                allowfullscreen>
+            </iframe>
 
-    <input type="file" id="brief" name="brief">
+            <form action="thank-you.html" method="GET">
+                <h3>Send me a message</h3>
 
-    <br><br>
+                <fieldset>
+                    <legend>Your Details</legend>
 
-    <label for="colour">Preferred website colour:</label>
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
 
-    <input type="color" id="colour" name="colour"
-           value="#1f5fa8">
+                    <br><br>
 
-    <br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
 
-    <label for="rating">
-        How much do you like my portfolio? (1–10)
-    </label>
+                <fieldset>
+                    <legend>Project Details</legend>
 
-    <input type="range" id="rating" name="rating"
-           min="1" max="10" value="7">
-    <br><br>
+                    <label for="phone">Phone (optional):</label>
+                    <input type="text"
+                           id="phone"
+                           name="phone"
+                           pattern="0[79][0-9]{8}"
+                           title="10 digits starting with 09 or 07">
 
-    <label for="budget">Your budget (ETB):</label>
+                    <br><br>
 
-    <input type="number" id="budget" name="budget"
-       min="1000" step="500">
-</fieldset>
-    <fieldset> 
-    <legend>Your Message</legend> 
- 
-    <label for="reason">Reason for contacting me:</label> 
-    <select id="reason" name="reason" required> 
-        <optgroup label="Work"> 
-            <option value="internship">Internship offer</option> 
-            <option value="freelance">Freelance project</option> 
-            <option value="job">Full-time job</option> 
-        </optgroup> 
-        <optgroup label="Study"> 
-            <option value="group-project">Group project</option> 
-            <option value="tutoring">Tutoring</option> 
-        </optgroup> 
-        <option value="other">Other</option> 
-    </select> 
-    <br><br> 
- 
-    <label for="message">Message:</label><br> 
-    <textarea id="message" name="message" rows="6" cols="40" required></textarea>
-     <br>
+                    <p>Preferred contact method:</p>
 
-<input type="checkbox" id="copy" name="copy" value="yes">
+                    <input type="radio"
+                           id="by-email"
+                           name="contact-method"
+                           value="email"
+                           checked>
 
-<label for="copy">Send me a copy of this message</label>
-</fieldset> 
-    <br><br>
+                    <label for="by-email">Email</label>
 
-<button type="submit">Send Message</button>
+                    <input type="radio"
+                           id="by-phone"
+                           name="contact-method"
+                           value="phone">
 
-<button type="reset">Clear</button>
-</form>
-</section>
-<hr>
+                    <label for="by-phone">Phone</label>
+
+                    <br><br>
+
+                    <label for="meeting">Preferred meeting date:</label>
+                    <input type="date"
+                           id="meeting"
+                           name="meeting"
+                           min="2026-11-01">
+
+                    <br><br>
+
+                    <label for="weeks">Project length (weeks):</label>
+                    <input type="number"
+                           id="weeks"
+                           name="weeks"
+                           min="1"
+                           max="52"
+                           step="1">
+
+                    <br><br>
+
+                    <label for="brief">Attach a project brief:</label>
+                    <input type="file" id="brief" name="brief">
+
+                    <br><br>
+
+                    <label for="colour">Preferred website colour:</label>
+                    <input type="color"
+                           id="colour"
+                           name="colour"
+                           value="#1f5fa8">
+
+                    <br><br>
+
+                    <label for="rating">
+                        How much do you like my portfolio? (1–10)
+                    </label>
+
+                    <input type="range"
+                           id="rating"
+                           name="rating"
+                           min="1"
+                           max="10"
+                           value="7">
+
+                    <br><br>
+
+                    <label for="budget">Your budget (ETB):</label>
+                    <input type="number"
+                           id="budget"
+                           name="budget"
+                           min="1000"
+                           step="500">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="reason">Reason for contacting me:</label>
+
+                    <select id="reason" name="reason" required>
+                        <optgroup label="Work">
+                            <option value="internship">Internship offer</option>
+                            <option value="freelance">Freelance project</option>
+                            <option value="job">Full-time job</option>
+                        </optgroup>
+
+                        <optgroup label="Study">
+                            <option value="group-project">Group project</option>
+                            <option value="tutoring">Tutoring</option>
+                        </optgroup>
+
+                        <option value="other">Other</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="message">Message:</label>
+                    <br>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              cols="40"
+                              required></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox" id="copy" name="copy" value="yes">
+                    <label for="copy">Send me a copy of this message</label>
+                </fieldset>
+
+                <br>
+
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
+            </form>
+        </section>
+    </main>
 
     <footer>
+        <p>&copy; 2026 Arsema Desalegn. All rights reserved.</p>
+
         <p>
-            
-        &copy; 2026 Arsema Desalegn. All rights reserved.</p>
-    Last updated:
-    <time datetime="2026-11-05">2 November 2026</time>
-    
+            Last updated:
+            <time datetime="2026-11-27">27 November 2026</time>
+        </p>
     </footer>
+
     <script>
-    const canvas = document.getElementById("myLogo");
-    const ctx = canvas.getContext("2d");
+        const canvas = document.getElementById("myLogo");
+        const ctx = canvas.getContext("2d");
 
-    ctx.fillStyle = "blue";
-    ctx.fillRect(0, 0, 120, 120);    
-    ctx.beginPath();
-    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-    ctx.fillStyle = "white";
-    ctx.fill();
-        
-    ctx.fillStyle = "blue";
-    ctx.font = "bold 32px Arial";
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-    ctx.fillText("AD", 60, 60);
+        ctx.fillStyle = "blue";
+        ctx.fillRect(0, 0, 120, 120);
 
-    const chart = document.getElementById("skillChart");
-    const chartCtx = chart.getContext("2d");
+        ctx.beginPath();
+        ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+        ctx.fillStyle = "white";
+        ctx.fill();
 
-    chartCtx.fillStyle = "blue";
-    chartCtx.fillRect(20, 130 - 96, 35, 96);
+        ctx.fillStyle = "blue";
+        ctx.font = "bold 32px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText("AD", 60, 60);
 
-    chartCtx.fillRect(90, 130 - 84, 35, 84);
+        const chart = document.getElementById("skillChart");
+        const chartCtx = chart.getContext("2d");
 
-    chartCtx.fillRect(160, 130 - 24, 35, 24);
+        chartCtx.fillStyle = "blue";
+        chartCtx.fillRect(20, 130 - 96, 35, 96);
+        chartCtx.fillRect(90, 130 - 60, 35, 60);
+        chartCtx.fillRect(160, 130 - 24, 35, 24);
+        chartCtx.fillRect(230, 130 - 78, 35, 78);
 
-    chartCtx.fillRect(230, 130 - 78, 35, 78);
+        chartCtx.fillStyle = "black";
+        chartCtx.font = "10px Arial";
+        chartCtx.textAlign = "center";
 
-    chartCtx.fillStyle = "black";
-    chartCtx.font = "10px Arial";
-    chartCtx.textAlign = "center";
-
-    chartCtx.fillText("HTML", 37, 145);
-    chartCtx.fillText("Python", 107, 145);
-    chartCtx.fillText("JavaScript", 177, 145);
-    chartCtx.fillText("C++", 247, 145);
-
-</script>
-    </body>
-    </html>
+        chartCtx.fillText("HTML", 37, 145);
+        chartCtx.fillText("Python", 107, 145);
+        chartCtx.fillText("JavaScript", 177, 145);
+        chartCtx.fillText("C++", 247, 145);
+    </script>
+</body>
+</html>
