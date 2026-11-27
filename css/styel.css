@@ -222,6 +222,8 @@ main {
 header {
     text-align: center;
     padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #1f5fa8, #0b2d55);
 }
 
 footer {
@@ -294,4 +296,27 @@ caption {
 
 ul ul {
     list-style-type: square;
+}
+
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
 }
