@@ -59,7 +59,8 @@ a {
     font-family: inherit;
     font-size: 1rem;
     border: none;
-    padding: 10px 20px;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
     cursor: pointer;
 }
 
@@ -70,6 +71,10 @@ a {
 
 .card {
     background-color: white;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
+    border-left: 4px solid hsl(37, 91%, 55%);
 }
 
 blockquote {
@@ -87,8 +92,12 @@ mark {
 }
 
 nav a {
+    display: inline-block;
     font-weight: bold;
     text-transform: uppercase;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
 }
 
 .card > p {
@@ -124,6 +133,7 @@ textarea {
     border: 2px solid #1f5fa8;
     font-family: inherit;
     font-size: 1rem;
+    padding: 0.4rem;
 }
 
 abbr[title] {
@@ -231,14 +241,57 @@ header img {
     border-radius: 50%;
 }
 
-nav a {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    margin: 0.25rem;
-    border: 2px solid #1f5fa8;
-}
-
 label[for^="lvl"] {
     display: inline-block;
     width: 7rem;
+}
+
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid hsl(37, 91%, 55%);
+}
+
+.card img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+}
+
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 1rem 0;
+    background-color: white;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+ul ul {
+    list-style-type: square;
 }
