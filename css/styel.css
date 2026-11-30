@@ -9,7 +9,7 @@ html {
 
 body {
     margin: 0;
-    background-color: #f4f6f9;
+    background-color: #c8daf6;
     color: #22313f;
     font-family: "Poppins", Arial, sans-serif;
     font-size: 1rem;
@@ -19,6 +19,8 @@ body {
 h1,
 h2,
 h3 {
+    line-height: 1.2;
+    font-weight: 600;
     color: #1f5fa8;
 }
 
@@ -33,7 +35,6 @@ h2 {
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
-    font-weight: 600;
 }
 
 h3 {
@@ -41,9 +42,23 @@ h3 {
     color: hsl(212, 69%, 39%);
 }
 
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
+}
+
 a {
     color: #1f5fa8;
     text-decoration: none;
+}
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code,
+pre {
+    font-family: "Courier New", monospace;
 }
 
 .tagline {
@@ -77,29 +92,6 @@ a {
     border-left: 4px solid hsl(37, 91%, 55%);
 }
 
-blockquote {
-    font-size: 1.2em;
-    font-style: italic;
-}
-
-code,
-pre {
-    font-family: "Courier New", monospace;
-}
-
-mark {
-    background-color: rgba(245, 166, 35, 0.35);
-}
-
-nav a {
-    display: inline-block;
-    font-weight: bold;
-    text-transform: uppercase;
-    padding: 0.5rem 1rem;
-    margin: 0.25rem;
-    border: 2px solid #1f5fa8;
-}
-
 .card > p {
     line-height: 1.8;
 }
@@ -113,7 +105,11 @@ legend ~ label {
 }
 
 #contact {
-    background-color: rgba(31, 95, 168, 0.08);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 #contact label {
@@ -224,15 +220,19 @@ header {
     padding: 2rem 1rem;
     background-image: url("../images/pattern.png"),
                       linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
 }
 
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    background-color: #22313f;
+    color: rgba(255, 255, 255, 0.8);
 }
 
 #logo,
+#myLogo,
 header img {
     display: block;
     margin: 0 auto 1rem;
@@ -243,9 +243,22 @@ header img {
     border-radius: 50%;
 }
 
+nav a {
+    display: inline-block;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
+}
+
 label[for^="lvl"] {
     display: inline-block;
     width: 7rem;
+}
+
+summary.btn {
+    display: inline-block;
 }
 
 section,
@@ -256,6 +269,7 @@ aside {
 
 aside {
     border-left: 6px solid hsl(37, 91%, 55%);
+    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
 }
 
 .card img,
@@ -263,6 +277,14 @@ video {
     display: block;
     max-width: 100%;
     height: auto;
+}
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
 
 iframe {
@@ -302,8 +324,25 @@ header h1 {
     color: white;
 }
 
+header h2 {
+    color: hsl(37, 91%, 75%);
+}
+
+header p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
 header .tagline {
     color: rgba(255, 255, 255, 0.85);
+}
+
+header a:link,
+header a:visited {
+    color: white;
+}
+
+header a:hover {
+    color: hsl(37, 91%, 75%);
 }
 
 header nav a:link,
@@ -318,5 +357,41 @@ header nav a:hover {
 
 header .btn {
     background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+}
+
+header .btn:hover {
+    background-color: hsl(37, 91%, 65%);
+}
+
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);
+}
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #22313f;
+    background-color: white;
+}
+
+.project-table th,
+.project-table td {
+    border: 1px solid #8a99aa;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.project-table thead th {
+    background-color: #1f5fa8;
+    color: white;
+}
+
+.project-table tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
+.project-table tfoot th {
+    background-color: #dce6f2;
     color: #22313f;
 }
