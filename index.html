@@ -136,8 +136,13 @@
             </iframe>
         </aside>
 
-        <section id="skills">
-            <h2>Skills</h2>
+        
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+        <div>
+            <h3>My Skills</h3>
 
             <ul>
                 <li>Programming Languages
@@ -163,7 +168,41 @@
                     </ul>
                 </li>
             </ul>
+        </div>
 
+        <div>
+            <h3>Skill Levels</h3>
+
+            <div class="skill-levels">
+                <div class="skill-row">
+                    <p>HTML</p>
+                    <meter min="0" max="100" low="40" high="75" optimum="90" value="80">80%</meter>
+                </div>
+
+                <div class="skill-row">
+                    <p>Python</p>
+                    <meter min="0" max="100" low="40" high="75" optimum="90" value="50">50%</meter>
+                </div>
+
+                <div class="skill-row">
+                    <p>JavaScript</p>
+                    <meter min="0" max="100" low="40" high="75" optimum="90" value="20">20%</meter>
+                </div>
+
+                <div class="skill-row">
+                    <p>C++</p>
+                    <meter min="0" max="100" low="40" high="75" optimum="90" value="65">65%</meter>
+                </div>
+            </div>
+
+            <h3>My Skill Chart</h3>
+
+            <canvas id="skillChart" width="300" height="150">
+                A bar chart showing my programming skill levels.
+            </canvas>
+        </div>
+
+        <div>
             <h3>My Learning Roadmap</h3>
 
             <ol>
@@ -173,7 +212,9 @@
                 <li>Learn database development and integration</li>
                 <li>Deploy my portfolio online</li>
             </ol>
+        </div>
 
+        <div>
             <h3>Tools I Use</h3>
 
             <dl>
@@ -186,8 +227,9 @@
                 <dt>Git and GitHub</dt>
                 <dd>Help me track code changes and store my projects online.</dd>
             </dl>
-
-            
+        </div>
+        </div>
+</section>     
 <h3>Skill Levels</h3>
 
 <div class="skill-levels">
@@ -211,17 +253,11 @@
         <meter min="0" max="100" low="40" high="75" optimum="90" value="65">65%</meter>
     </div>
 </div>
-
-            <h3>My Skill Chart</h3>
-
-            <canvas id="skillChart" width="300" height="150">
-                A bar chart showing my programming skill levels.
-            </canvas>
         </section>
 
         <section id="projects">
             <h2>Projects</h2>
-
+        <div class="project-grid">
             <article class="card">
                 <h3>C++ Programming Assignments</h3>
 
@@ -281,7 +317,7 @@ int main() {
     return 0;
 }</code></pre>
             </article>
-
+</div>
             <p>
                 <a href="projects.html">See all my projects →</a>
             </p>
